@@ -1,9 +1,6 @@
 # Age Calculator
 ---
-title: "How to Calculate Exact Age: Rules, Leap Years, and Step-by-Step Guide"
-description: "Learn how to calculate exact age in years, months, and days, handle leap years and varying month lengths, and get direct answers to common age calculation questions."
-keywords: ["calculate exact age", "age calculator", "how to calculate age from date of birth", "age in years months days", "leap year age calculation"]
----
+Learn how to calculate exact age in years, months, and days, handle leap years and varying month lengths, and get direct answers to common age calculation questions.
 
 # How to Calculate Exact Age: Rules, Leap Years, and Step-by-Step Guide
 
